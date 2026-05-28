@@ -1,0 +1,26 @@
+# Virtual environment
+venv/
+.venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment secrets
+.env
+
+# Streamlit config/secrets
+.streamlit/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Data files (we don't want to track datasets)
+*.csv
+*.xlsx
+*.xls
+*.jsonl
+*.log
